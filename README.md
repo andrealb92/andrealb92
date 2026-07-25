@@ -41,6 +41,6 @@ Everything above ships through Claude Code. Agent skills, subagents, and a lot o
 
 [![Website](https://img.shields.io/badge/coqueiromidia.com.br-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://coqueiromidia.com.br)
 [![Instagram](https://img.shields.io/badge/@andre__alb-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/andre_alb)
-[![Email](https://img.shields.io/badge/andre@coqueiromidia.com.br-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andre@coqueiromidia.com.br)
+[![Get in touch](https://img.shields.io/badge/Get_in_touch-1E293B?style=for-the-badge&logo=maildotru&logoColor=white)](https://coqueiromidia.com.br/contato)
 
 <sub>Parnaíba, Piauí — Brazil 🇧🇷</sub>
