@@ -18,7 +18,7 @@ Most of what I build is closed-source and running in production for paying clien
 
 ## How I work
 
-I don't build software for a living — I build it so the business runs better, which means the code has to earn its place. No framework tourism, no rewrites for taste, no abstraction I can't justify on a Tuesday.
+I build custom software and SaaS products for my own companies and for clients, so the code has to earn its place. No framework tourism, no rewrites for taste, no abstraction I can't justify on a Tuesday.
 
 The stack is boring on purpose so the product can be the interesting part:
 
